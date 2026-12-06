@@ -111,7 +111,6 @@ if ($method === 'DELETE') {
 
     respond(200, ['deleted' => true]);
 }
-
 // PUT: update the product and return its saved values
 $product = readProduct();
 $product['id'] = $id;
@@ -121,3 +120,4 @@ $stmt = $pdo->prepare(
 );
 $stmt->execute($product);
 respond(200, findProduct($pdo, $id));
+// 
