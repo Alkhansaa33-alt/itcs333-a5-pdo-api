@@ -10,6 +10,7 @@ function respond(int $status, array $data): void
     echo json_encode($data, JSON_THROW_ON_ERROR);
     exit;
 }
+//
 
 function readProduct(): array
 {
